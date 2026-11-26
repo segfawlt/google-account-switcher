@@ -8,7 +8,7 @@ When you're signed into multiple Google accounts in Firefox (`u/0`, `u/1`, `u/2`
     <img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt="Get the Firefox Add-on" width="200" />
   </a>
 </p>
----
+
 ## Note
 This extension does not collect your credentials or make any internet connections. If you have security concerns, feel free to inspect the code using any AI agent to verify its safety.
 
